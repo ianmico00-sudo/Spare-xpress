@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . '/../includes/api_auth.php';
 // Get Order Timeline API
 require_once __DIR__ . '/../../includes/session_init.php';
 spx_session_start();

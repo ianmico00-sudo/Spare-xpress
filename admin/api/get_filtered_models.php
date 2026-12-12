@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . '/../includes/api_auth.php';
 // API endpoint for filtered models
 include __DIR__ . '/../../includes/config.php';
 
